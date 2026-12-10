@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d12">
+  <meta name="description" content="Відлік до старту нової ліги Path of Exile 2 і вибір білда.">
+  <title>Що ж це буде 2 · Старт ліги</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="./"><span class="sigil" aria-hidden="true"></span>Що ж це буде <b>2</b></a>
+      <a class="nav-link" href="#build">Вибір білда</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <img class="hero-art" src="./hero.webp" width="1672" height="941" fetchpriority="high" alt="Двоє героїв із золотими екзальтами серед фентезійних руїн. Що ж це буде 2.">
+    </div>
+
+    <section class="launch" aria-labelledby="launch-title">
+      <div class="ornament" aria-hidden="true"><span></span></div>
+      <p class="eyebrow">Path of Exile 2 <span aria-hidden="true">·</span> Реліз 1.0</p>
+      <h1 id="launch-title">Старт нової ліги</h1>
+      <time id="release-time" datetime="2026-12-11T19:00:00Z">11 грудня 2026 <span aria-hidden="true">·</span> 21:00 за Києвом</time>
+      <div class="countdown" id="countdown" role="timer" aria-label="Час до старту нової ліги">
+        <div class="countdown-unit"><span class="countdown-value" id="days">–</span><span class="countdown-label">Дні</span></div>
+        <div class="countdown-unit"><span class="countdown-value" id="hours">–</span><span class="countdown-label">Години</span></div>
+        <div class="countdown-unit"><span class="countdown-value" id="minutes">–</span><span class="countdown-label">Хвилини</span></div>
+        <div class="countdown-unit"><span class="countdown-value" id="seconds">–</span><span class="countdown-label">Секунди</span></div>
+      </div>
+      <p class="launch-status" id="launch-status" role="status" hidden>Ліга стартувала!</p>
+    </section>
+
+    <section class="build-panel" id="build" aria-label="Вибір білда">
+      <iframe
+        class="build-form"
+        title="Вибір білда · Що ж це буде 2"
+        src="https://docs.google.com/forms/d/e/1FAIpQLSf02upivjDvLw-_8AL9hDDVildPIPNmULFp0nTx9ugoL6clww/viewform?embedded=true"
+        width="640"
+        height="587"
+        loading="lazy"></iframe>
+      <a class="form-link" href="https://docs.google.com/forms/d/e/1FAIpQLSf02upivjDvLw-_8AL9hDDVildPIPNmULFp0nTx9ugoL6clww/viewform">Відкрити форму окремо</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="https://store.steampowered.com/news/app/2694490/view/698783137904199598">Офіційний час старту ліги</a>
+  </footer>
+</body>
+</html>
